@@ -22,9 +22,7 @@ const imgs = ['demo1.png', 'demo2.png', 'demo3.png', 'demo4.png', 'demo5.png'];
 <script>
   import gsap from 'gsap';
   import { ScrollTrigger } from 'gsap/ScrollTrigger';
-
   gsap.registerPlugin(ScrollTrigger);
-
   const panels = gsap.utils.toArray<HTMLElement>('.panel');
   panels.pop();
 
