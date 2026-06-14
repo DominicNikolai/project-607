@@ -9,7 +9,7 @@
   font-family: Mori;
   font-style: normal;
   font-weight: 400;
-  src: url(https://assets.codepen.io/16327/PPMori-Regular.woff) format("woff");
+  src: url(https://assets.codepen.io/16327/PPMori-Regular.woff) format('woff');
 }
 
 @font-face {
@@ -17,7 +17,7 @@
   font-family: Mori;
   font-style: normal;
   font-weight: 600;
-  src: url(https://assets.codepen.io/16327/PPMori-SemiBold.woff) format("woff");
+  src: url(https://assets.codepen.io/16327/PPMori-SemiBold.woff) format('woff');
 }
 
 @font-face {
@@ -26,7 +26,7 @@
   font-style: normal;
   font-weight: 400;
   src: url(https://assets.codepen.io/16327/PPFraktionMono-Bold.woff)
-    format("woff");
+    format('woff');
 }
 
 :root {
@@ -54,21 +54,13 @@
     var(--color-orangey) 19.42%,
     #f7bdf8 73.08%
   );
-  --gradient-lipstick: linear-gradient(
-    165.72deg,
-    #f7bdf8 21.15%,
-    #cd237f 81.93%
-  );
+  --gradient-lipstick: linear-gradient(165.72deg, #f7bdf8 21.15%, #cd237f 81.93%);
   --gradient-purple-haze: linear-gradient(
     153.58deg,
     #f7bdf8 32.25%,
     #2f3cc0 92.68%
   );
-  --gradient-skyfall: linear-gradient(
-    131.77deg,
-    #0a157a 30.82%,
-    #15bfe4 81.82%
-  );
+  --gradient-skyfall: linear-gradient(131.77deg, #0a157a 30.82%, #15bfe4 81.82%);
   --gradient-emerald-city: linear-gradient(
     166.9deg,
     var(--color-shockingly-green) 53.19%,
@@ -93,17 +85,10 @@
     #0ae448 20.74%,
     #abff84 65.5%
   );
-  --color-core-heading-gradient: linear-gradient(
-      180deg,
-      #d6ffc3 0%,
-      rgba(214, 255, 195, 0) 100%
-    ),
-    #f3ffee;
-  --color-core-intro-gradient: linear-gradient(
-      144.5deg,
-      #e8ffdd 65.09%,
-      #7dea7b 122.73%
-    ),
+  --color-core-heading-gradient:
+    linear-gradient(180deg, #d6ffc3 0%, rgba(214, 255, 195, 0) 100%), #f3ffee;
+  --color-core-intro-gradient:
+    linear-gradient(144.5deg, #e8ffdd 65.09%, #7dea7b 122.73%),
     linear-gradient(311.31deg, #7ef89e 36.08%, #e5ffd9 106.98%);
   --color-text-purple: #d2ceff;
   --color-text-purple-lt: #dfdcff;
@@ -120,12 +105,8 @@
     #fd9f3b 80.73%,
     #ff8709 100%
   );
-  --color-svg-heading-gradient: linear-gradient(
-      180deg,
-      #ffbd77 0%,
-      rgba(254, 197, 251, 0) 100%
-    ),
-    #ffe4c7;
+  --color-svg-heading-gradient:
+    linear-gradient(180deg, #ffbd77 0%, rgba(254, 197, 251, 0) 100%), #ffe4c7;
   --color-ui-blue: #bef3fe;
   --color-ui-blue-lt: #e1faff;
   --color-ui-blue-codeblk: #f6feff;
@@ -350,8 +331,9 @@
   justify-content: center;
   text-align: center;
   color: var(--dark);
-  background: var(--gradient-macha),
-    url("https://assets.codepen.io/16327/noise-e82662fe.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--gradient-macha),
+    url('https://assets.codepen.io/16327/noise-e82662fe.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
   font-weight: 600;
   line-height: 1.2;
@@ -637,7 +619,7 @@ button:hover {
 
 .hr-top::before {
   background-color: var(--color-surface25);
-  content: "";
+  content: '';
   height: 0.0625rem;
   left: 10%;
   position: absolute;
@@ -647,7 +629,7 @@ button:hover {
 
 .hr-bottom::after {
   background-color: var(--color-surface25);
-  content: "";
+  content: '';
   height: 0.0625rem;
   left: 10%;
   position: absolute;
@@ -674,7 +656,7 @@ button:hover {
   margin: 0 auto;
   width: 20px;
   height: 20px;
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZmZmY2UxIiBkPSJNNDU2LjIsMTkyLjJjLTIwLjUtMjAuNS01My41LTIwLjgtNzMuNy0wLjZMMjU3LDM0NC4xTDEwNC41LDE5MS42Yy0yMC4yLTIwLjItNTMuMi0xOS45LTczLjcsMC42Yy0yMC41LDIwLjUtMjAuOCw1My41LTAuNiw3My43bDE5MCwxOTBjMTAuMSwxMC4xLDIzLjQsMTUuMSwzNi44LDE1YzEzLjMsMC4xLDI2LjctNC45LDM2LjgtMTVsMTkwLTE5MEM0NzYuOSwyNDUuNyw0NzYuNywyMTIuNyw0NTYuMiwxOTIuMnoiLz48L3N2Zz4=");
+  background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZmZmY2UxIiBkPSJNNDU2LjIsMTkyLjJjLTIwLjUtMjAuNS01My41LTIwLjgtNzMuNy0wLjZMMjU3LDM0NC4xTDEwNC41LDE5MS42Yy0yMC4yLTIwLjItNTMuMi0xOS45LTczLjcsMC42Yy0yMC41LDIwLjUtMjAuOCw1My41LTAuNiw3My43bDE5MCwxOTBjMTAuMSwxMC4xLDIzLjQsMTUuMSwzNi44LDE1YzEzLjMsMC4xLDI2LjctNC45LDM2LjgtMTVsMTkwLTE5MEM0NzYuOSwyNDUuNyw0NzYuNywyMTIuNyw0NTYuMiwxOTIuMnoiLz48L3N2Zz4=');
   background-size: contain;
 }
 
@@ -726,7 +708,7 @@ ul pre.prettyprint {
 }
 
 .checkbox label:before {
-  content: "";
+  content: '';
   width: 20px;
   height: 20px;
   border-radius: 2px;
@@ -735,7 +717,7 @@ ul pre.prettyprint {
   margin-right: 10px;
 }
 
-.checkbox input[type="checkbox"]:checked ~ label:before {
+.checkbox input[type='checkbox']:checked ~ label:before {
   background: var(--green) no-repeat center;
   background-size: 12px 12px;
   background-image: url(data:image/svg+xml;utf8;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iaXNvLTg4NTktMSI/Pgo8IS0tIEdlbmVyYXRvcjogQWRvYmUgSWxsdXN0cmF0b3IgMTYuMC4wLCBTVkcgRXhwb3J0IFBsdWctSW4gLiBTVkcgVmVyc2lvbjogNi4wMCBCdWlsZCAwKSAgLS0+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgdmVyc2lvbj0iMS4xIiBpZD0iQ2FwYV8xIiB4PSIwcHgiIHk9IjBweCIgd2lkdGg9IjE2cHgiIGhlaWdodD0iMTZweCIgdmlld0JveD0iMCAwIDQ1LjcwMSA0NS43IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCA0NS43MDEgNDUuNzsiIHhtbDpzcGFjZT0icHJlc2VydmUiPgo8Zz4KCTxnPgoJCTxwYXRoIGQ9Ik0yMC42ODcsMzguMzMyYy0yLjA3MiwyLjA3Mi01LjQzNCwyLjA3Mi03LjUwNSwwTDEuNTU0LDI2LjcwNGMtMi4wNzItMi4wNzEtMi4wNzItNS40MzMsMC03LjUwNCAgICBjMi4wNzEtMi4wNzIsNS40MzMtMi4wNzIsNy41MDUsMGw2LjkyOCw2LjkyN2MwLjUyMywwLjUyMiwxLjM3MiwwLjUyMiwxLjg5NiwwTDM2LjY0Miw3LjM2OGMyLjA3MS0yLjA3Miw1LjQzMy0yLjA3Miw3LjUwNSwwICAgIGMwLjk5NSwwLjk5NSwxLjU1NCwyLjM0NSwxLjU1NCwzLjc1MmMwLDEuNDA3LTAuNTU5LDIuNzU3LTEuNTU0LDMuNzUyTDIwLjY4NywzOC4zMzJ6IiBmaWxsPSIjRkZGRkZGIi8+Cgk8L2c+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPGc+CjwvZz4KPC9zdmc+Cg==);
@@ -744,180 +726,180 @@ ul pre.prettyprint {
 .flair {
   width: 100px;
   height: 100px;
-  background-image: url("https://assets.codepen.io/16327/flair.png");
+  background-image: url('https://assets.codepen.io/16327/flair.png');
   background-size: contain;
   background-repeat: no-repeat;
   will-change: transform;
 }
 
 .flair--2 {
-  background-image: url("https://assets.codepen.io/16327/flair-2.png");
+  background-image: url('https://assets.codepen.io/16327/flair-2.png');
 }
 
 .flair--3 {
-  background-image: url("https://assets.codepen.io/16327/flair-3.png");
+  background-image: url('https://assets.codepen.io/16327/flair-3.png');
 }
 
 .flair--4 {
-  background-image: url("https://assets.codepen.io/16327/flair-4.png");
+  background-image: url('https://assets.codepen.io/16327/flair-4.png');
 }
 
 .flair--5 {
-  background-image: url("https://assets.codepen.io/16327/flair-5.png");
+  background-image: url('https://assets.codepen.io/16327/flair-5.png');
 }
 
 .flair--6 {
-  background-image: url("https://assets.codepen.io/16327/flair-6.png");
+  background-image: url('https://assets.codepen.io/16327/flair-6.png');
 }
 
 .flair--7 {
-  background-image: url("https://assets.codepen.io/16327/flair-7.png");
+  background-image: url('https://assets.codepen.io/16327/flair-7.png');
 }
 
 .flair--8 {
-  background-image: url("https://assets.codepen.io/16327/flair-8.png");
+  background-image: url('https://assets.codepen.io/16327/flair-8.png');
 }
 
 .flair--9 {
-  background-image: url("https://assets.codepen.io/16327/flair-9.png");
+  background-image: url('https://assets.codepen.io/16327/flair-9.png');
 }
 
 .flair--10 {
-  background-image: url("https://assets.codepen.io/16327/flair-10.png");
+  background-image: url('https://assets.codepen.io/16327/flair-10.png');
 }
 
 .flair--11 {
-  background-image: url("https://assets.codepen.io/16327/flair-11.png");
+  background-image: url('https://assets.codepen.io/16327/flair-11.png');
 }
 
 .flair--12 {
-  background-image: url("https://assets.codepen.io/16327/flair-12.png");
+  background-image: url('https://assets.codepen.io/16327/flair-12.png');
 }
 
 .flair--13 {
-  background-image: url("https://assets.codepen.io/16327/flair-13.png");
+  background-image: url('https://assets.codepen.io/16327/flair-13.png');
 }
 
 .flair--14 {
-  background-image: url("https://assets.codepen.io/16327/flair-14.png");
+  background-image: url('https://assets.codepen.io/16327/flair-14.png');
 }
 
 .flair--15 {
-  background-image: url("https://assets.codepen.io/16327/flair-15.png");
+  background-image: url('https://assets.codepen.io/16327/flair-15.png');
 }
 
 .flair--16 {
-  background-image: url("https://assets.codepen.io/16327/flair-16.png");
+  background-image: url('https://assets.codepen.io/16327/flair-16.png');
 }
 
 .flair--17 {
-  background-image: url("https://assets.codepen.io/16327/flair-17.png");
+  background-image: url('https://assets.codepen.io/16327/flair-17.png');
 }
 
 .flair--18 {
-  background-image: url("https://assets.codepen.io/16327/flair-18.png");
+  background-image: url('https://assets.codepen.io/16327/flair-18.png');
 }
 
 .flair--19 {
-  background-image: url("https://assets.codepen.io/16327/flair-19.png");
+  background-image: url('https://assets.codepen.io/16327/flair-19.png');
 }
 
 .flair--20 {
-  background-image: url("https://assets.codepen.io/16327/flair-20.png");
+  background-image: url('https://assets.codepen.io/16327/flair-20.png');
 }
 
 .flair--21 {
-  background-image: url("https://assets.codepen.io/16327/flair-21.png");
+  background-image: url('https://assets.codepen.io/16327/flair-21.png');
 }
 
 .flair--22 {
-  background-image: url("https://assets.codepen.io/16327/flair-22.png");
+  background-image: url('https://assets.codepen.io/16327/flair-22.png');
 }
 
 .flair--23 {
-  background-image: url("https://assets.codepen.io/16327/flair-23.png");
+  background-image: url('https://assets.codepen.io/16327/flair-23.png');
 }
 
 .flair--24 {
-  background-image: url("https://assets.codepen.io/16327/flair-24.png");
+  background-image: url('https://assets.codepen.io/16327/flair-24.png');
 }
 
 .flair--25 {
-  background-image: url("https://assets.codepen.io/16327/flair-25.png");
+  background-image: url('https://assets.codepen.io/16327/flair-25.png');
 }
 
 .flair--26 {
-  background-image: url("https://assets.codepen.io/16327/flair-26.png");
+  background-image: url('https://assets.codepen.io/16327/flair-26.png');
 }
 
 .flair--27 {
-  background-image: url("https://assets.codepen.io/16327/flair-27.png");
+  background-image: url('https://assets.codepen.io/16327/flair-27.png');
 }
 
 .flair--28 {
-  background-image: url("https://assets.codepen.io/16327/flair-28.png");
+  background-image: url('https://assets.codepen.io/16327/flair-28.png');
 }
 
 .flair--29 {
-  background-image: url("https://assets.codepen.io/16327/flair-29.png");
+  background-image: url('https://assets.codepen.io/16327/flair-29.png');
 }
 
 .flair--30 {
-  background-image: url("https://assets.codepen.io/16327/flair-30.png");
+  background-image: url('https://assets.codepen.io/16327/flair-30.png');
 }
 
 .flair--31 {
-  background-image: url("https://assets.codepen.io/16327/flair-31.png");
+  background-image: url('https://assets.codepen.io/16327/flair-31.png');
 }
 
 .flair--32 {
-  background-image: url("https://assets.codepen.io/16327/flair-32.png");
+  background-image: url('https://assets.codepen.io/16327/flair-32.png');
 }
 
 .flair--33 {
-  background-image: url("https://assets.codepen.io/16327/flair-33.png");
+  background-image: url('https://assets.codepen.io/16327/flair-33.png');
 }
 
 .flair--34 {
-  background-image: url("https://assets.codepen.io/16327/flair-34.png");
+  background-image: url('https://assets.codepen.io/16327/flair-34.png');
 }
 
 .flair--35 {
-  background-image: url("https://assets.codepen.io/16327/flair-35.png");
+  background-image: url('https://assets.codepen.io/16327/flair-35.png');
 }
 
 .flair--3D-1 {
-  background-image: url("https://assets.codepen.io/16327/3D-keyframe.png");
+  background-image: url('https://assets.codepen.io/16327/3D-keyframe.png');
 }
 .flair--3D-2 {
-  background-image: url("https://assets.codepen.io/16327/3D-poly.png");
+  background-image: url('https://assets.codepen.io/16327/3D-poly.png');
 }
 .flair--3D-3 {
-  background-image: url("https://assets.codepen.io/16327/3D-semi.png");
+  background-image: url('https://assets.codepen.io/16327/3D-semi.png');
 }
 .flair--3D-4 {
-  background-image: url("https://assets.codepen.io/16327/3D-spiral.png");
+  background-image: url('https://assets.codepen.io/16327/3D-spiral.png');
 }
 .flair--3D-5 {
-  background-image: url("https://assets.codepen.io/16327/3D-squish.png");
+  background-image: url('https://assets.codepen.io/16327/3D-squish.png');
 }
 .flair--3D-6 {
-  background-image: url("https://assets.codepen.io/16327/3D-triangle.png");
+  background-image: url('https://assets.codepen.io/16327/3D-triangle.png');
 }
 .flair--3D-7 {
-  background-image: url("https://assets.codepen.io/16327/3D-tube.png");
+  background-image: url('https://assets.codepen.io/16327/3D-tube.png');
 }
 .flair--3D-8 {
-  background-image: url("https://assets.codepen.io/16327/3D-tunnel.png");
+  background-image: url('https://assets.codepen.io/16327/3D-tunnel.png');
 }
 .flair--3D-9 {
-  background-image: url("https://assets.codepen.io/16327/3D-combo.png");
+  background-image: url('https://assets.codepen.io/16327/3D-combo.png');
 }
 .flair--3D-10 {
-  background-image: url("https://assets.codepen.io/16327/3D-cone.png");
+  background-image: url('https://assets.codepen.io/16327/3D-cone.png');
 }
 .flair--3D-11 {
-  background-image: url("https://assets.codepen.io/16327/3D-hoop.png");
+  background-image: url('https://assets.codepen.io/16327/3D-hoop.png');
 }
 
 .flair-cont {
@@ -931,69 +913,72 @@ ul pre.prettyprint {
 .box.green,
 .gradient-green {
   color: var(--dark);
-  background: var(--gradient-macha),
-    url("https://assets.codepen.io/16327/noise-e82662fe.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--gradient-macha),
+    url('https://assets.codepen.io/16327/noise-e82662fe.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
 }
 
 .box.green-lt,
 .gradient-green-2 {
   color: var(--dark);
-  background: var(--gradient-emerald-city),
-    url("https://assets.codepen.io/16327/noise-e82662fe.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--gradient-emerald-city),
+    url('https://assets.codepen.io/16327/noise-e82662fe.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
 }
 
 .box.orange,
 .gradient-orange {
   color: var(--dark);
-  background: var(--gradient-orange-crush),
-    url("https://assets.codepen.io/16327/noise.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--gradient-orange-crush), url('https://assets.codepen.io/16327/noise.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
 }
 
 .box.purple,
 .gradient-purple {
   color: var(--dark);
-  background: var(--gradient-purple-haze),
-    url("https://assets.codepen.io/16327/noise.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--gradient-purple-haze), url('https://assets.codepen.io/16327/noise.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
 }
 
 .box.blue-lt .gradient-blue-2 {
   color: var(--dark);
-  background: var(--gradient-summer-fair),
-    url("https://assets.codepen.io/16327/noise.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--gradient-summer-fair), url('https://assets.codepen.io/16327/noise.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
 }
 
 .box.blue,
 .gradient-blue {
   color: var(--dark);
-  background: var(--color-ui-gradient),
-    url("https://assets.codepen.io/16327/noise-e82662fe.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--color-ui-gradient),
+    url('https://assets.codepen.io/16327/noise-e82662fe.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
 }
 
 .box.red,
 .gradient-red {
   color: var(--dark);
-  background: var(--gradient-lipstick),
-    url("https://assets.codepen.io/16327/noise.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--gradient-lipstick), url('https://assets.codepen.io/16327/noise.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
 }
 
 .box.pink,
 .gradient-pink {
   color: var(--dark);
-  background: var(--color-scroll-gradient),
-    url("https://assets.codepen.io/16327/noise.png"); /* Replace with the path to your noise texture image */
+  background:
+    var(--color-scroll-gradient), url('https://assets.codepen.io/16327/noise.png'); /* Replace with the path to your noise texture image */
   background-blend-mode: color-dodge; /* Blend the noise texture with the gradient */
 }
 
 .gradient-blue-dark {
-  background: var(--gradient-skyfall),
-    url(https://assets.codepen.io/16327/noise.png);
+  background:
+    var(--gradient-skyfall), url(https://assets.codepen.io/16327/noise.png);
   background-blend-mode: color-dodge;
 }
 
@@ -1001,13 +986,13 @@ ul pre.prettyprint {
   position: relative;
 }
 .noise:after {
-  content: "";
+  content: '';
   position: absolute;
   top: 0;
   bottom: 0;
   right: 0;
   left: 0;
-  background: url("https://assets.codepen.io/16327/noise.png");
+  background: url('https://assets.codepen.io/16327/noise.png');
   opacity: 0.4;
   pointer-events: none;
 }
@@ -1050,12 +1035,17 @@ ul pre.prettyprint {
 /* Background and default text */
 
 /* Required base Prism layout styles */
-code[class*="language-"],
-pre[class*="language-"] {
+code[class*='language-'],
+pre[class*='language-'] {
   color: #bfc7d5;
   background: #201f1f;
   text-shadow: none;
-  font-family: Fraktion Mono, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+  font-family:
+    Fraktion Mono,
+    Monaco,
+    'Andale Mono',
+    'Ubuntu Mono',
+    monospace;
   font-size: 16px;
   direction: ltr;
   text-align: left;
@@ -1068,7 +1058,7 @@ pre[class*="language-"] {
 }
 
 /* Ensure <pre> blocks have proper padding and overflow */
-pre[class*="language-"] {
+pre[class*='language-'] {
   padding: 1em;
   margin: 0.5em 0;
   overflow: auto;
@@ -1076,17 +1066,17 @@ pre[class*="language-"] {
 }
 
 /* Inline code */
-:not(pre) > code[class*="language-"] {
+:not(pre) > code[class*='language-'] {
   padding: 0.1em;
   border-radius: 0.3em;
   white-space: normal;
 }
 
-code[class*="language-"],
-pre[class*="language-"] {
+code[class*='language-'],
+pre[class*='language-'] {
   color: var(--color-surface-white);
   background: #201f1f;
-  font-family: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+  font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
   max-width: 600px;
 }
 
@@ -1199,14 +1189,14 @@ pre[class*="language-"] {
 
 .gsap-marker-end,
 .gsap-marker-scroller-end {
-  font-family: "Mori" !important;
+  font-family: 'Mori' !important;
   color: #fa7777 !important;
   border-color: #fa7777 !important;
 }
 
 .gsap-marker-start,
 .gsap-marker-scroller-start {
-  font-family: "Mori" !important;
+  font-family: 'Mori' !important;
   color: #abff84 !important;
   border-color: #abff84 !important;
 }
@@ -1255,7 +1245,7 @@ pre[class*="language-"] {
 
 .braces:before {
   position: absolute;
-  content: "";
+  content: '';
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 27 78'%3E%3Cpath fill='%23FFFCE1' d='M26.52 77.21h-5.75c-6.83 0-12.38-5.56-12.38-12.38V48.38C8.39 43.76 4.63 40 .01 40v-4c4.62 0 8.38-3.76 8.38-8.38V12.4C8.38 5.56 13.94 0 20.77 0h5.75v4h-5.75c-4.62 0-8.38 3.76-8.38 8.38V27.6c0 4.34-2.25 8.17-5.64 10.38 3.39 2.21 5.64 6.04 5.64 10.38v16.45c0 4.62 3.76 8.38 8.38 8.38h5.75v4.02Z'%3E%3C/path%3E%3C/svg%3E");
   right: 100%;
   height: 2rem;
@@ -1267,7 +1257,7 @@ pre[class*="language-"] {
 
 .braces:after {
   position: absolute;
-  content: "";
+  content: '';
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 27 78'%3E%3Cpath fill='%23FFFCE1' d='M26.52 77.21h-5.75c-6.83 0-12.38-5.56-12.38-12.38V48.38C8.39 43.76 4.63 40 .01 40v-4c4.62 0 8.38-3.76 8.38-8.38V12.4C8.38 5.56 13.94 0 20.77 0h5.75v4h-5.75c-4.62 0-8.38 3.76-8.38 8.38V27.6c0 4.34-2.25 8.17-5.64 10.38 3.39 2.21 5.64 6.04 5.64 10.38v16.45c0 4.62 3.76 8.38 8.38 8.38h5.75v4.02Z'%3E%3C/path%3E%3C/svg%3E");
   left: 100%;
   height: 2rem;
